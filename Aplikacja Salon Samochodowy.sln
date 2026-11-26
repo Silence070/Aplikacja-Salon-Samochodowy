@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aplikacja Salon Samochodowy", "Aplikacja Salon Samochodowy\Aplikacja Salon Samochodowy.csproj", "{BD4FC1D3-02BD-427C-94B3-03F559F24AC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auto", "Auto\Auto.csproj", "{678CC1BC-FADE-4E85-9DA2-7E03BE726D61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD4FC1D3-02BD-427C-94B3-03F559F24AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD4FC1D3-02BD-427C-94B3-03F559F24AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD4FC1D3-02BD-427C-94B3-03F559F24AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD4FC1D3-02BD-427C-94B3-03F559F24AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{678CC1BC-FADE-4E85-9DA2-7E03BE726D61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{678CC1BC-FADE-4E85-9DA2-7E03BE726D61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{678CC1BC-FADE-4E85-9DA2-7E03BE726D61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{678CC1BC-FADE-4E85-9DA2-7E03BE726D61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37FB2216-9297-4192-BBA2-A72137BF2A22}
+	EndGlobalSection
+EndGlobal
